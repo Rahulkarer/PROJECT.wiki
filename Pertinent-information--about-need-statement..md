@@ -8,3 +8,20 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 
  It has been recommended as one potential mechanism to improve efficiency.
 
+## Types of Dispensing Machine.
+
+Vending machine.
+
+Candy dispensing machine.
+
+Automatic Ticket dispensing machine.
+
+Fortune teller machine.
+
+Pick and place machine.
+
+Automatic tablet dispensing machine.
+
+
+
+
