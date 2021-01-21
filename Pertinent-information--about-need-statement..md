@@ -99,7 +99,7 @@ C and C++ language are used for programming.
 ## SIGNIFICANCE AND SCOPE OF DESPENSING MACHINE:
 
  The availability of dispensing machine is very important because many people depend on them to access product conveniently, they are normally used to dispense candy, drinks, foods and other consumables that do not require a sales person’s presence. These machines cater for needs of consumers whenever they need them. Considering the pace at which the world is working in today, it is important to have fast paced machine that dispense what consumer need.
- This type of machine is preferred by many traders because of the many benefits they have.
+ This type of machine is preferred by many traders because of the benefits they have.
 
  1. Saves time.
  2. Choice of product available at any time of day.
