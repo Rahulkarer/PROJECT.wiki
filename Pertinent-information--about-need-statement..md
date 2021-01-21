@@ -37,7 +37,7 @@ Automatic tablet dispensing machine.
 
 
 
-### Image of gear machanism used for pushing chocalate in automatic chocalate dispensing machine.
+### Image of gear mechanism used for pushing chocolate in automatic chocolate dispensing machine.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjSuVJi1b3GSiT9r86yry1PCb_CS302N7jZA&usqp=CAU)
 
 
@@ -49,4 +49,25 @@ Automatic tablet dispensing machine.
 
 ### Image of Candy/pill dispensing machine.
 ![](https://i.ytimg.com/vi/Z5GADxTa1sA/maxresdefault.jpg)
+
+
+
+
+
+# About Dispensing/Vending machine
+A vending machine is an automated machine that provides items such as snacks, beverages, cigarettes and lottery tickets to consumers after cash, a credit card, or a specially designed card is inserted into the machine.[1]
+
+## Mechanism of Dispensing machine:
+ Internal communication in dispensing machines is basically controlled by controllers like Arduino. Its basic function is to dispense, which can be achevied as follows:
+ 
+After payment has been tendered, a product may become available by:
+
+•	The machine releasing it, so that it falls in an open compartment at the bottom, or into a cup, either released first, or put in by the customer,
+
+ or
+
+•	The unlocking of a door, drawer, or turning of a knob.
+
+Some products need to be prepared to become available. For example, tickets are printed or magnetized on the spot, and coffee is freshly concocted. One of the most common form of dispensing machine, the snack machine, often uses a metal coil which when ordered rotates to release the product.
+
 
