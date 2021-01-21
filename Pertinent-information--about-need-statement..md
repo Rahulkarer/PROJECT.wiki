@@ -55,7 +55,7 @@ Automatic tablet dispensing machine.
 
 
 # About Dispensing/Vending machine
-A vending machine is an automated machine that provides items such as snacks, beverages, cigarettes and lottery tickets to consumers after cash, a credit card, or a specially designed card is inserted into the machine.[1]
+A vending machine is an automated machine that provides items such as snacks, beverages, cigarettes and lottery tickets to consumers after cash, a credit card, or a specially designed card is inserted into the machine.
 
 ## Mechanism of Dispensing machine:
  Internal communication in dispensing machines is basically controlled by controllers like Arduino. Its basic function is to dispense, which can be achevied as follows:
@@ -69,5 +69,41 @@ After payment has been tendered, a product may become available by:
 •	The unlocking of a door, drawer, or turning of a knob.
 
 Some products need to be prepared to become available. For example, tickets are printed or magnetized on the spot, and coffee is freshly concocted. One of the most common form of dispensing machine, the snack machine, often uses a metal coil which when ordered rotates to release the product.
+
+## Mechanism of dispensing machine using Arduino & RFID card:
+
+• An Arduino based dispensing machine is designed.
+ 
+• The Arduino can be programmed with Arduino software.
+ 
+• The RFID card is used to provide cashless payment. 
+
+• The Lcd display information and product available at Output of vending machine.
+
+### Software Implementation:
+The software part programming through Arduino Uno software. 
+
+It is easy to write code and upload it to the board.
+
+C and C++ language are used for programming.
+
+### Hardware Implementation:
+
+• Arduino Uno kit.
+
+• RFID tag and reader.
+
+• Candy Assembly.
+
+
+## SIGNIFICANCE AND SCOPE OF DESPENSING MACHINE:
+
+ The availability of dispensing machine is very important because many people depend on them to access product conveniently, they are normally used to dispense candy, drinks, foods and other consumables that do not require a sales person’s presence. These machines cater for needs of consumers whenever they need them. Considering the pace at which the world is working in today, it is important to have fast paced machine that dispense what consumer need.
+ This type of machine is preferred by many traders because of the many benefits they have.
+
+ 1. Saves time.
+ 2. Choice of product available at any time of day.
+
+
 
 
