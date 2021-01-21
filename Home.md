@@ -1,7 +1,9 @@
-# Need statement
+# Problem definition on need  statement
 
-### To create a automatic dispensing machine to dispense nuts & bolts.
+## Need statement
 
-## Problem defination on need statement.
+To create an automatic dispensing machine to dispense nuts.
 
-###  To design a automatic dispensing machine which can dispense items like nuts bolts & screws. The machine should not occupy space more than 2*2*2.The manufacturing cost should cross Rs:5000.The machine should have an asthentic look. It should the capacity to store upto 1000 nuts or bolts. It should automatically dispense maximum of 2-3 nuts& bolts each time. The machine should be portable from one place to another & should be user friendly.
+## Problem definition on need statement.
+
+To design an automatic dispensing machine which can dispense nuts. The machine should dispense the nuts only after receiving the coin. It should have the capacity to store upto 1000 nuts. The machine should not occupy space more than 2*2*2 ft. The manufacturing cost should cross Rs:5000. It should automatically dispense maximum of 2-3 nuts while dispensing. The machine should have an austhentic look. The machine should be portable from one place to another & should be user friendly.
