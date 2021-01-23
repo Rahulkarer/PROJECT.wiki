@@ -2,7 +2,7 @@
 
 ## Need statement
 
-To create an automatic dispensing machine to dispense nuts.
+Automatic dispensing machine have their own importance in this pandemic era. JG industry is involved in manufacturing such automatic dispensing machines. The company has received an order from garage looking for dispensing machine that can dispense items like keys, nuts and bolts. Garage is looking for automated solutions.
 
 ## Problem definition on need statement.
 
