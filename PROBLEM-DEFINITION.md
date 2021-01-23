@@ -13,7 +13,7 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 |03|When should the machine dispense the nuts?|Machine should dispense the nuts only after receiving the coin| Function|
 |04|Should the machine be portable?| Yes, the machine should be portable|  Objective|
 |05|What other function should the machine must be able to do?| The machine must be able to indicate weather the machine is On/Off| Function|
-|06|Should it dispense same quantity  of nuts every time?| Yes, It should dispense same quantity of nuts every time| Objective|
+|06|How much quantity if nuts should it dispense?| It should dispense at least 1 nut each time | Constraint|
 |07|How much can machine cost?| Try to build it within Rs:5000| Constraint |
 |08|Should the machine be User friendly?| Yes, the machine should be user friendly & safe to use| Objective|
 |09| What should be the size of the machine?| The size of the machine should not cross 2x2x2 ft| Constraint|
@@ -25,7 +25,7 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 |-----|----------|
 |01| Machine Shouls be automatic|
 |02| Machine should be easily portable from on e place to another|
-|03| Machine should dispense same quantity of nuts every time|
+|03|The machine can be able to store at least 100 nuts|
 |04| Machine should be user friendly|
 |05| Machine should be safe to use|
 
@@ -33,7 +33,22 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 
 |Sl.No| constraints |
 |-----|-------------|
-|
+|01|The machine should not occupy space more than 2 cubic ft|
+|02|Machine should dispense at least 1 nut each time|
+|03| The machine should be built within the budget of Rs:5000|
+|04|The machine should be built  with non-toxic substance|
+|05|The machine should weigh less so that it can be easily portable|
+
+
+## Establish Functions
+
+|Sl.No| Functions |
+|-----|-----------|
+|01| The machine should automatically dispense nuts|
+|02|It should sense the coin when inserted|
+|03|Machine should indicate weather the machine is ON/OFF|
+
+
 
 
 
