@@ -8,17 +8,21 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 
 |Sl.No|Questions|Answers|Function/Objective/Constraint|
 |-----|---------|-------|-----------------------------|
-|01|What is the basic function of the machine| The basic function of the machine is to dispense nuts|Function|
+|01|What is the basic function of the machine?| The basic function of the machine is to dispense nuts|Function|
 |02|Should the machine be automatic?|Yes, the machine should be automatic| Objective|
 |03|When should the machine dispense the nuts?|Machine should dispense the nuts only after receiving the coin| Function|
 |04|Should the machine be portable?| Yes, the machine should be portable|  Objective|
 |05|What other function should the machine must be able to do?| The machine must be able to indicate weather the machine is On/Off| Function|
-|06|
+|06|Should it dispense same quantity  of nuts every time?| Yes, It should dispense same quantity of nuts every time| Objective|
+|07|How much can machine cost?| Try to build it within Rs:5000| Constraint |
+|08|Should the machine be User friendly?| Yes, the machine shold be user friendly & safe to use| Objective|
+|09| What should be the size of the machine?| The size of the machine should not cross 2x2x2| Constraint|
+|10|What should be the storage capacity of nuts?| The machine can be able to store at least 100 nuts| Objective| 
 
 
  
 ## Problem definition on need statement.
   
-To design an automatic dispensing machine which can dispense nuts. The machine should dispense the nuts only after receiving the coin. It should have the capacity to store upto 100 nuts. The machine should not occupy space more than 2*2*2 ft. The manufacturing cost should cross Rs:5000. It should automatically dispense maximum of 2-3 nuts while dispensing. The machine should have an austhentic look. The machine should be portable from one place to another & should be user friendly.
+To design an automatic dispensing machine which can dispense nuts. The machine should dispense the nuts only after receiving the coin. It should have the capacity to store up to 100 nuts. The machine should not occupy space more than 2*2*2 ft. The manufacturing cost should cross Rs:5000. It should automatically dispense maximum of 2-3 nuts while dispensing. The machine should have an austhentic look. The machine should be portable from one place to another & should be user friendly.
 
 
