@@ -55,6 +55,6 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 
 ## Problem definition on need statement.
   
-To design an automatic dispensing machine which can dispense nuts. The machine should dispense the nuts only after receiving the coin. It should have the capacity to store up to 100 nuts. The machine should not occupy space more than 2xx2 ft. The manufacturing cost should cross Rs:5000. It should dispense same quantity of nuts every time. The machine should have an austhentic look. The machine should be portable from one place to another & should be user friendly.
+To design an automatic dispensing machine which can dispense nuts. The machine should dispense the nuts only after receiving the coin. It should have the capacity to store up to 100 nuts. The machine should not occupy space more than 2x2x2 ft. The manufacturing cost should cross Rs:5000. It should dispense same quantity of nuts every time. The machine should have an austhentic look. The machine should be portable from one place to another & should be user friendly.
 
 
