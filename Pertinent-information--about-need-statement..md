@@ -54,7 +54,7 @@ Automatic tablet dispensing machine.
 
 
 
-# About Dispensing/Vending machine
+# About Dispensing machine
 A vending machine is an automated machine that provides items such as snacks, beverages, cigarettes and lottery tickets to consumers after cash, a credit card, or a specially designed card is inserted into the machine.
 
 ## Mechanism of Dispensing machine:
