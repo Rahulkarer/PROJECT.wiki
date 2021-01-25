@@ -18,7 +18,7 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 |08|Should the machine be User friendly?| Yes, the machine should be user friendly & safe to use| Objective|
 |09| What should be the size of the machine?| The size of the machine should not cross 2x2x2 ft| Constraint|
 |10|What should be the storage capacity of nuts?| The machine must be able to store at least 100 nuts| Objective| 
-|11|Should it display the number of coins inserted? |Yes| Function|
+
 
 ##  Identifying Client's Objectives.
 
@@ -50,7 +50,6 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 |01| The machine should automatically dispense nuts|
 |02|It should sense the coin when inserted|
 |03|Machine should indicate weather the machine is ON/OFF|
-|04|It should display the number of coins inserted|
 
 
 ## Problem definition on need statement.
