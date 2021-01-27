@@ -12,5 +12,22 @@
 |08|Orient nuts in the  nut storage section|
 |09|Check nut availability| 
 
-## Function Chart
+## Function Tree
 ![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(6).png)
+
+
+## Clustering of Functions
+![](https://github.com/Rahulkarer/Problem-defination/blob/main/789.png)
+
+
+## Subfunctions identified
+
+01.Storing unit
+
+02.Dispensing unit
+
+03.Sensing unit
+
+04.Indication unit
+
+05.Casing unit
