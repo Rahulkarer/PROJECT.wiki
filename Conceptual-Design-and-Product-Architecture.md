@@ -12,5 +12,5 @@
 |08|Orient nuts in the  nut storage section|
 |09|Check nut availability| 
 
-
-
+## Function Chart
+![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(6).png)
