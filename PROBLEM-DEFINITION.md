@@ -16,7 +16,7 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 |06|How much quantity of nuts should it dispense?| It should dispense at least 1 nut each time | Constraint|
 |07|How much can machine cost?| Try to build it within Rs:5000| Constraint |
 |08|Should the machine be User friendly?| Yes, the machine should be user friendly & safe to use| Objective|
-|09| What should be the size of the machine?| The size of the machine should not cross 2x2x2 ft| Constraint|
+|09| What should be the size of the machine?| The size of the machine should not cross 1.5x1.5x1.5 ft| Constraint|
 |10|What should be the storage capacity of nuts?| The machine must be able to store at least 100 nuts| Objective| 
 
 
@@ -47,13 +47,13 @@ Automatic dispensing machine have their own importance in this pandemic era. JG 
 
 |Sl.No| Functions |
 |-----|-----------|
-|01| The machine should automatically dispense nuts|
+|01|The machine should automatically dispense nuts|
 |02|It should sense the coin when inserted|
 |03|Machine should indicate weather the machine is ON/OFF|
 
 
 ## Problem definition on need statement.
   
-To design an automatic dispensing machine which can dispense nuts. The machine should dispense the nuts only after receiving the coin. It should have the capacity to store up to 100 nuts. The machine should not occupy space more than 2x2x2 ft. The manufacturing cost should cross Rs:5000. It should dispense same quantity of nuts every time. The machine should have an austhentic look. The machine should be portable from one place to another & should be user friendly.
+To design an automatic dispensing machine which can dispense nuts. The machine should dispense the nuts only after receiving the coin. It should have the capacity to store up to 100 nuts. The machine should not occupy space more than 1.5x1.5x1.5 ft. The manufacturing cost should not cross Rs:5000. It should dispense same quantity of nuts every time. The machine should have an austhentic look. The machine should be portable from one place to another & should be user friendly.
 
 
