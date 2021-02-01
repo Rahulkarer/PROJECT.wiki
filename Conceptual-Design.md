@@ -35,3 +35,10 @@
 |Indicating weather the machine is on or off|LED Light|LED display|Buzzer|Speaker|
 |Movement of nut to withdrawal section|Crank|Gear and motor mechanism|Belt drive|Claw picker|
 |Storing the nuts|Storing the nuts inside a pipe like structure|Flour mill mouth|
+
+
+## Concepts
+
+### Concept 1
+
+![](https://github.com/Rahulkarer/Problem-defination/blob/main/WhatsApp%20Image%202021-02-01%20at%203.15.41%20PM%20(1).jpeg)
