@@ -13,11 +13,10 @@
 |09|Check nut availability| 
 
 ## Function Tree
-![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(6).png)
+![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(10).png)
 
 
 ## Clustering of Functions
-![](https://github.com/Rahulkarer/Problem-defination/blob/main/789.png)
 
 
 ## Subfunctions identified
