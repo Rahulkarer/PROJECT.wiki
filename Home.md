@@ -1,1 +1,8 @@
-Welcome to the Problem-defination wiki!
+# TEAM
+
+|NAME|ROLL NO|
+|----|-------|
+|RAHUL KARER|506|
+|RAHUL SALIMATH|507|
+|DEEPTI AMBLI|538|
+|ADITI DESAI|544|
