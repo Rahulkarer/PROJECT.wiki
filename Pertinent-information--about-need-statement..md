@@ -36,6 +36,9 @@ Automatic tablet dispensing machine.
 ![](https://i.pinimg.com/originals/15/c5/90/15c590ab0bde74d942b2933fed12c772.jpg)
 
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyFRZ3lEoh8OEhHkUTfNO-apKOH0uSKOKG2g&usqp=CAU)
+
+
 
 ### Image of gear mechanism used for pushing chocolate in automatic chocolate dispensing machine.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjSuVJi1b3GSiT9r86yry1PCb_CS302N7jZA&usqp=CAU)
