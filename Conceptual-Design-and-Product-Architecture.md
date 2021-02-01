@@ -17,7 +17,7 @@
 
 
 ## Clustering of Functions
-
+![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(9).png)
 
 ## Subfunctions identified
 
