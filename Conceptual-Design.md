@@ -42,3 +42,7 @@
 ### Concept 1
 
 ![](https://github.com/Rahulkarer/Problem-defination/blob/main/WhatsApp%20Image%202021-02-01%20at%203.15.41%20PM%20(1).jpeg)
+
+![](https://github.com/Rahulkarer/Problem-defination/blob/main/WhatsApp%20Image%202021-02-01%20at%203.15.41%20PM%20(2).jpeg)
+
+
