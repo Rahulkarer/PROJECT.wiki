@@ -13,8 +13,7 @@
 |09|Check nut availability| 
 
 ## Function Tree
-![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(10).png)
-
+![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(12).png)
 
 ## Clustering of Functions
 ![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(9).png)
