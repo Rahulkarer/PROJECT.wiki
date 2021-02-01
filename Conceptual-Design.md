@@ -53,3 +53,36 @@
 ![](https://github.com/Rahulkarer/Problem-defination/blob/main/WhatsApp%20Image%202021-02-01%20at%203.16.08%20PM.jpeg)
 
 
+
+## Weightage of Objectives
+
+|SL No|OBJECTIVES|WEIGHTAGES|
+|-----|----------|----------|
+|01|Portability|
+|02|Safety|
+|03|Cost|
+|04|Use of standard parts|
+
+## PUGH CHART
+
+|OBJECTIVES|WEIGHTAGE|DESIGN IDEA-1|DESIGN IDEA-2|DESIGN IDEA-3|DESIGN IDEA-4|
+|----------|---------|-------------|-------------|-------------|-------------|
+|Portability|
+|Safety|
+|Cost|
+|Use of standard parts|
+|+ Score|
+|- Score|
+|Total|
+
+## Justifications
+
+|Design Idea No.|	Objective	|Score given	|Justification|
+|---------------|-----------------------|---------------|-------------|
+|1|	Safety	|	
+|2|	Portability|		
+|3|	Use of standard cost|		
+|4|	Cost|
+
+
+
