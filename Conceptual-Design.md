@@ -27,11 +27,11 @@
 
 05.Casing unit
 
-## Morphological chart
+## Morphological chart 
 
 |Functions|  Mean 1|Mean2|Mean 3|Mean 4|
 |---------|--------|-----|------|------|
-|Sensing coin|Infrared sensor|Proximity Sensor|Coin mechanism of payphone|Ultra sonic sensor|
+|Sensing coin|Infrared sensor  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtDMittrSw643XwWRH2fUrqyMesAj81IjY-Q&usqp=CAU)|Proximity Sensor |Coin mechanism of payphone|Ultra sonic sensor|
 |Indicating weather the machine is on or off|LED Light|LED display|Buzzer|Speaker|
 |Movement of nut to withdrawal section|Crank|Gear and motor mechanism|Belt drive|Claw picker|
 |Storing the nuts|Storing the nuts inside a pipe like structure|Flour mill mouth|Conical Type|Cubical type|
