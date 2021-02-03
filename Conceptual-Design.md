@@ -31,10 +31,10 @@
 
 |Functions|  Mean 1|Mean2|Mean 3|Mean 4|
 |---------|--------|-----|------|------|
-|Sensing coin|Infrared sensor  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtDMittrSw643XwWRH2fUrqyMesAj81IjY-Q&usqp=CAU)|Proximity Sensor       ![](https://github.com/Rahulkarer/PROJECT/blob/main/Proximity%20sensor.jpg)|Coin mechanism of payphone|Ultra sonic sensor ![](https://github.com/Rahulkarer/PROJECT/blob/main/UV%20sensor.jpg)|
+|Sensing coin|Infrared sensor  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtDMittrSw643XwWRH2fUrqyMesAj81IjY-Q&usqp=CAU)|Proximity Sensor       ![](https://github.com/Rahulkarer/PROJECT/blob/main/Proximity%20sensor.jpg)|Photoelectric sensor![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa9ceSf7UhKfn_5fHcIVqZNyv5lDyYt99aEQ&usqp=CAU) |Ultra sonic sensor ![](https://github.com/Rahulkarer/PROJECT/blob/main/UV%20sensor.jpg)|
 |Indicating weather the machine is on or off|LED Light ![](https://github.com/Rahulkarer/PROJECT/blob/main/led%20light.jpg)|LED display  ![](https://github.com/Rahulkarer/PROJECT/blob/main/led%20display.jpg)|Buzzer ![](https://github.com/Rahulkarer/PROJECT/blob/main/buzzer.jpg)|Speaker ![](https://github.com/Rahulkarer/PROJECT/blob/main/speaker.jpg)|
 |Movement of nut to withdrawal section|Crank ![](https://github.com/Rahulkarer/PROJECT/blob/main/crank.jpg)|Gear and motor mechanism ![](https://github.com/Rahulkarer/PROJECT/blob/main/gear.jpg)|Belt drive ![](https://github.com/Rahulkarer/PROJECT/blob/main/belt%20drive.jpg)|Claw picker ![](https://github.com/Rahulkarer/PROJECT/blob/main/claw%20picker.jpg)|
-|Storing the nuts|Storing the nuts inside a pipe like structure ![](https://github.com/Rahulkarer/PROJECT/blob/main/pipe.png)|Flour mill mouth|Conical Type|Cubical type|
+|Storing the nuts|Storing the nuts inside a pipe like structure ![](https://github.com/Rahulkarer/PROJECT/blob/main/pipe.png)|Conical Type ![](https://github.com/Rahulkarer/PROJECT/blob/main/mill%20%20.jpeg)|Cubical type|
 
 
 ## Concepts
