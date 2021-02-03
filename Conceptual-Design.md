@@ -10,10 +10,10 @@
 |06|Check nut availability| 
 
 ## Function Tree
-![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(12).png)
+![](https://github.com/Rahulkarer/PROJECT/blob/main/Screenshot%20(19).png)
 
 ## Clustering of Functions
-![](https://github.com/Rahulkarer/Problem-defination/blob/main/Screenshot%20(14).png)
+![](https://github.com/Rahulkarer/PROJECT/blob/main/Screenshot%20(16).png)
 
 ## Subfunctions identified
 
@@ -35,7 +35,8 @@
 |Indicating weather the machine is on or off|LED Light ![](https://github.com/Rahulkarer/PROJECT/blob/main/led%20light.jpg)|LED display  ![](https://github.com/Rahulkarer/PROJECT/blob/main/led%20display.jpg)|Buzzer ![](https://github.com/Rahulkarer/PROJECT/blob/main/buzzer.jpg)|Speaker ![](https://github.com/Rahulkarer/PROJECT/blob/main/speaker.jpg)|
 |Movement of nut to withdrawal section|Crank ![](https://github.com/Rahulkarer/PROJECT/blob/main/crank.jpg)|Gear and motor mechanism ![](https://github.com/Rahulkarer/PROJECT/blob/main/gear.jpg)|Belt drive ![](https://github.com/Rahulkarer/PROJECT/blob/main/belt%20drive.jpg)|Claw picker ![](https://github.com/Rahulkarer/PROJECT/blob/main/claw%20picker.jpg)|
 |Storing the nuts|Storing the nuts inside a pipe like structure ![](https://github.com/Rahulkarer/PROJECT/blob/main/pipe.png)|Conical Type ![](https://github.com/Rahulkarer/PROJECT/blob/main/mill%20%20.jpeg)|Cubical type|
-
+|Casing|Aluminium casing ![](https://github.com/Rahulkarer/PROJECT/blob/main/Aluminium.jpg)| Wood casing ![](https://github.com/Rahulkarer/PROJECT/blob/main/wood.jpg)| Iron casing ![](https://github.com/Rahulkarer/PROJECT/blob/main/iron.jpg)|Plastic casing|
+|Storing the coins| Inside a machine with a lock| outside the machine with a lock| 
 
 ## Concepts
 
@@ -75,14 +76,6 @@
 |- Score|
 |Total|
 
-## Justifications
-
-|Design Idea No.|	Objective	|Score given	|Justification|
-|---------------|-----------------------|---------------|-------------|
-|1|	Safety	|	
-|2|	Portability|		
-|3|	Use of standard cost|		
-|4|	Cost|
 
 
 
