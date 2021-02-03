@@ -74,7 +74,7 @@
 |Use of standard parts|6| |0|0|+|
 |+ Score| |0|2|3|1|
 |- Score| |0|1|0|3|
-|Total| |0|4|22|-6|
+|Total| |0|4|22|-16|
 
 
 
