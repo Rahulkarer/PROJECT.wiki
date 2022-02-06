@@ -1,1 +1,1 @@
-Welcome to the PROJECT wiki!
+Greetings to all!
